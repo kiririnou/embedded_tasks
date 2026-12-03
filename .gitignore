@@ -40,6 +40,9 @@ STM32F411CEUX_*.ld
 *.project
 *.cproject
 *.mxproject
+*.settings
+
+# esp-idf specific start
 build/
 
 // esp-idf specific
@@ -61,6 +64,7 @@ pytest_embedded_log/
 
 # idf-component-manager output
 dependencies.lock
+# esp-idf specific end
 
 # Ignore common binary and object files generated during compilation.
 # They should not be included in the repository as they are build artifacts.
