@@ -1,0 +1,10 @@
+#ifndef CONFIG_H_
+#define CONFIG_H_
+
+#define CONFIG_LOG_BUFFER_SIZE 256u
+
+#define CONFIG_LED_HEARTBEAT_HALF_PERIOD_MS 1000u
+
+#define CONFIG_ADC_USE_INTERRUPTS 1u
+
+#endif /* CONFIG_H_ */
